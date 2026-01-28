@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Krishna Reddy | Generative AI Assistant</title>
+    <meta name="description" content="A Generative AI chatbot built using OpenAI, LangChain, Gradio, and Hugging Face by Krishna Reddy." />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="https://gradio.s3-us-west-2.amazonaws.com/3.39.0/gradio.js"></script>
+</head>
+<body>
+    <div class="main-container">
+        <div class="description-container">
+            <div class="profile-section">
+                <div class="profile-pic-container">
+                    <div class="profile-pic">
+                        <img class="student-pic" src="https://herobot.app/wp-content/uploads/2022/11/AI-bot-1.jpg" alt="ProfilePic" />
+                    </div>
+                </div>
+                <div class="profile-info-container">
+                    <h3 class="name">KRISHNA REDDY</h3>
+                    <p class="bot-extra-info">20 Years Old | Youthful | Dynamic AI</p>
+                </div>
+            </div>
+
+            <div class="project-details-container">
+                <h1 class="heading">Generative AI Project</h1>
+                <p class="description">
+                    Krishna can be your All-in-One Assistant, from answering questions to engaging in casual conversations.
+                </p>
+            </div>
+
+            <div class="i-have-learnt-section">
+                <p class="i-have-learnt">I've learnt:</p>
+                <div class="topics-list">
+                    <div class="topic-icon tooltip" id="googleColab"><span class="tooltiptext">Google Colab</span></div>
+                    <div class="topic-icon tooltip" id="openAi"><span class="tooltiptext">OpenAI</span></div>
+                    <div class="topic-icon tooltip" id="langChain"><span class="tooltiptext">LangChain</span></div>
+                    <div class="topic-icon tooltip" id="gradio"><span class="tooltiptext">Gradio</span></div>
+                    <div class="topic-icon tooltip" id="playHt"><span class="tooltiptext">PlayHT</span></div>
+                    <div class="topic-icon tooltip" id="huggingFace"><span class="tooltiptext">Hugging Face</span></div>
+                </div>
+                <div class="about-section"></div>
+            </div>
+
+            <div class="footer-section footer-desktop">
+                <span class="heart-beat">❤️</span>
+                <span class="footer-info">Built during Gen AI workshop</span>
+            </div>
+        </div>
+
+        <div class="chat-bot-container">
+            <gradio-app src="https://krishna-reddy123-mygen-ai-chatbot.hf.space"></gradio-app>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
